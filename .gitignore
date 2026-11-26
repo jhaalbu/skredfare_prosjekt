@@ -1,0 +1,4 @@
+datapakke_skredfare/
+*.geojson
+*.parquet
+*.csv
