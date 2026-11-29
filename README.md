@@ -1,5 +1,22 @@
 # Skredfareprosjekt
 
+[06_samanlikning_baseline.ipynb](06_samanlikning_baseline.ipynb) samanliknar
+varsla i `grunnlag.duckdb` med 43-feature-modellen i HTML-kartet på same
+1 328 vegar, 06–06-døgn og 53 positive vegdagar i 2025. Databasen blir lesen
+skriveverna; den opphavlege `baseline.ipynb` blir ikkje endra. NVE-eksporten
+på gult+ fangar 37/53 (69,81 %) med 3,63 % prioritert km-døgn, mot ML sine
+38/53 (71,70 %) med 6,97 %. Begge fangar 36; berre NVE fangar éin, berre ML to.
+
+Dette er ei samanlikning i ettertid: éin versjon per varselserie er lagra,
+og 26 av dei 30 relevante 2025-radene er publiserte etter gyldigstart.
+Manglande treff er ikkje dokumenterte grøne vurderingar. Notebooken viser
+dekningskontroll og daglege vegandelar med positive vegdagar som søyler.
+Han krev `duckdb`, `shapely`, `pyarrow`, `pandas`, `numpy` og `matplotlib`.
+Resultat og kjeldefingeravtrykk blir lagra i
+[assets/nve_samanlikning_2025.json](assets/nve_samanlikning_2025.json).
+Kontrollane kan køyrast med
+`.venv/Scripts/python.exe tests/check_nve_samanlikning.py`.
+
 Start med [01_data_og_eda.ipynb](01_data_og_eda.ipynb). Notebooken lastar inn
 treningsåret 2023, dei 63 døgnlaga som historikk og elleve grunnkolonnar.
 I tillegg kjem 21 perfekt-prognose-features for det valde parametersettet.

@@ -6,3 +6,5 @@ datapakke_skredfare/
 .uv-cache/
 .ipynb_checkpoints/
 __pycache__/
+*.duckdb
+*.json
