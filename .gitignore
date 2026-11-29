@@ -2,3 +2,7 @@ datapakke_skredfare/
 *.geojson
 *.parquet
 *.csv
+.venv/
+.uv-cache/
+.ipynb_checkpoints/
+__pycache__/

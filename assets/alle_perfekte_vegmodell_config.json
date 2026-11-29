@@ -1,0 +1,73 @@
+{
+  "features": [
+    "aktsemd_del",
+    "rr_3h",
+    "rr_6h",
+    "rr_lag1d",
+    "rr3d_lag1d",
+    "rrl_lag1d",
+    "rr3hprrr3hxm5_lag1d",
+    "rrsc_lag1d",
+    "sd_lag1d",
+    "swepr_lag1d",
+    "qtt_lag1d",
+    "qtt7d_lag1d",
+    "qttsdai_lag1d",
+    "qtt3dls_lag1d",
+    "gwb_landslideindex1_lag1d",
+    "windDirection10m24h06_lag1d",
+    "windSpeed10m24h06_lag1d",
+    "fmi10d_lag1d",
+    "fsm2_frd_lag1d",
+    "gwb_qprqxyrx30yr_lag1d",
+    "gwb_sssdev_lag1d",
+    "tm_lag1d",
+    "rr_neste24h_perfekt",
+    "tm_neste24h_perfekt",
+    "rr_neste3h_perfekt",
+    "rr_neste6h_perfekt",
+    "rr3d_slutt24h_perfekt",
+    "rrl_slutt24h_perfekt",
+    "rr3hprrr3hxm5_slutt24h_perfekt",
+    "rrsc_slutt24h_perfekt",
+    "sd_slutt24h_perfekt",
+    "swepr_slutt24h_perfekt",
+    "qtt_slutt24h_perfekt",
+    "qtt7d_slutt24h_perfekt",
+    "qttsdai_slutt24h_perfekt",
+    "qtt3dls_slutt24h_perfekt",
+    "gwb_landslideindex1_slutt24h_perfekt",
+    "windDirection10m24h06_slutt24h_perfekt",
+    "windSpeed10m24h06_slutt24h_perfekt",
+    "fmi10d_slutt24h_perfekt",
+    "fsm2_frd_slutt24h_perfekt",
+    "gwb_qprqxyrx30yr_slutt24h_perfekt",
+    "gwb_sssdev_slutt24h_perfekt"
+  ],
+  "best_params": {
+    "max_depth": 2,
+    "min_child_weight": 5,
+    "n_estimators": 200
+  },
+  "threshold": 0.0001847731036832556,
+  "recall_goal": 0.7,
+  "train_period": [
+    "2015-01-01",
+    "2023-12-31"
+  ],
+  "threshold_period": [
+    "2024-01-04",
+    "2024-12-31"
+  ],
+  "experiment": "Historical analyses as perfect weather and hydrological forecasts; daily native product at D+1 06 UTC, not verified per-theme validity windows",
+  "validation": {
+    "terskel": 0.0001847731036832556,
+    "treff_%": 71.08433734939759,
+    "vegandel_%": 11.749521781681754,
+    "km_per_doegn": 715.5608749084656,
+    "dagleg_p95_%": 54.00797544738513,
+    "dagleg_maks_%": 88.61971231028542,
+    "fanga_positive": 59.0,
+    "positive_utanfor": 24.0
+  }
+}

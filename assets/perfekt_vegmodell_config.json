@@ -1,0 +1,37 @@
+{
+  "features": [
+    "aktsemd_del",
+    "rr_3h",
+    "rr_6h",
+    "rr_lag1d",
+    "rr3d_lag1d",
+    "rrl_lag1d",
+    "rr3hprrr3hxm5_lag1d",
+    "rrsc_lag1d",
+    "sd_lag1d",
+    "swepr_lag1d",
+    "qtt_lag1d",
+    "qtt7d_lag1d",
+    "qttsdai_lag1d",
+    "qtt3dls_lag1d",
+    "gwb_landslideindex1_lag1d",
+    "windDirection10m24h06_lag1d",
+    "windSpeed10m24h06_lag1d",
+    "fmi10d_lag1d",
+    "fsm2_frd_lag1d",
+    "gwb_qprqxyrx30yr_lag1d",
+    "gwb_sssdev_lag1d",
+    "tm_lag1d",
+    "rr_neste24h_perfekt",
+    "tm_neste24h_perfekt"
+  ],
+  "best_params": {
+    "max_depth": 2,
+    "min_child_weight": 5,
+    "n_estimators": 200
+  },
+  "threshold": 0.0002591347729321569,
+  "recall_goal": 0.7,
+  "calibration_year": 2024,
+  "experiment": "observed future weather as perfect forecast"
+}
